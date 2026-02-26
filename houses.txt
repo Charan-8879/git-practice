@@ -1,0 +1,16 @@
+commit 6573ba0f26650ef373ec9507d146fa9d106123cf
+Author: Charan Teja <charananisetti222006@gmail.com>
+Date:   Wed Feb 25 12:43:24 2026 +0530
+
+    names.txt files modified
+
+diff --git a/names.txt b/names.txt
+new file mode 100644
+index 0000000..388fb3a
+--- /dev/null
++++ b/names.txt
+@@ -0,0 +1,4 @@
++ my names A, charan teja
++ i an student kARE
++ Btech and cse-aiml
++ 
